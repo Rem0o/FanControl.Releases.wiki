@@ -1,0 +1,1 @@
+Fan Control supports plugins to inject sensors and controls into the software from external sources.
