@@ -1,5 +1,7 @@
 Fan Control supports plugins to inject sensors and controls into the software from external sources.
 
+Example: https://github.com/Rem0o/FanControl.DellPlugin
+
 ## Requirements:
 
 * .NET assembly (dll) named FanControl.[YourPluginName].dll
