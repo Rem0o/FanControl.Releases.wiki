@@ -26,9 +26,10 @@ The load method gets passed a "container" object which contains different lists 
 
 A sensor has the following members
 
-1. Name
-2. Value
-3. Update()
+1. Id
+2. Name
+3. Value
+4. Update()
 
 The Update method is called internally by the FanControl backend every update cycle, which right now is 1 Hz. Update the value of your sensor in that method from whatever source you are using.
 
