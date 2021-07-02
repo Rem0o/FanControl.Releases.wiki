@@ -1,6 +1,6 @@
 Fan Control supports plugins to inject sensors and controls into the software from external sources.
 
-Example: https://github.com/Rem0o/FanControl.DellPlugin
+Example: https://github.com/Rem0o/FanControl.DellPlugin and https://github.com/Rem0o/FanControl.HWInfo
 
 ## Requirements:
 
