@@ -22,6 +22,13 @@ Initialize => Load => Close. <br><br>
 These methods should be able to be called in this order any number of times without any side-effect or undisposed resources.
 The load method gets passed a "container" object which contains different lists for your sensors to be added.
 
+## IPlugin2
+
+New implementation that inherits IPlugin and adds
+1. Update()
+
+Use this method if you want a single hook to update all your sensors from a single method instead of updating from every sensor.
+
 ## IPluginSensor
 
 A sensor has the following members
