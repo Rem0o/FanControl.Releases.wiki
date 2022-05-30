@@ -22,6 +22,10 @@ Initialize => Load => Close. <br><br>
 These methods should be able to be called in this order any number of times without any side-effect or undisposed resources.
 The load method gets passed a "container" object which contains different lists for your sensors to be added.
 
+You may (optional) inject the following in your plugin's constructor:
+* IPluginDialog: Let you invoke a message dialog to the user
+* IPluginLogger: Let you write in the error log file.
+
 ## IPlugin2
 
 New implementation that inherits IPlugin and adds
