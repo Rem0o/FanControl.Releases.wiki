@@ -6,7 +6,7 @@ Example: https://github.com/Rem0o/FanControl.DellPlugin and https://github.com/R
 
 * .NET assembly (dll) named FanControl.[YourPluginName].dll
 * Reference FanControl.Plugins.dll from https://github.com/Rem0o/FanControl.Releases/blob/master/FanControl.zip
-* Implement the interface IPlugin
+* Implement the interface IPlugin _OR_ IPlugin2
 * Drop your dll into the Plugins folder of FanControl. At startup, it will find IPlugins implementations by reflection.
 
 ## IPlugin
