@@ -33,6 +33,12 @@ New implementation that inherits IPlugin and adds
 
 Use this method if you want a single hook to update all your sensors from a single method instead of updating from every sensor.
 
+## IPlugin3
+
+1. event RefreshRequested;
+
+Use this event to tell FanControl the plugin needs a full refresh or crashed.
+
 ## IPluginSensor
 
 A sensor has the following members
@@ -55,3 +61,9 @@ A sensor has the following methods
 
 The Set( val ) method should activate your control and apply the value to it.
 The Reset() method is called when the control is disabled and should return back to its default state.
+
+## IPluginControlSensor2 (inherits IPluginControlSensor)
+
+1. PairedFanSensorId
+
+Associate a speed (RPM) sensor to this control sensor so FanControl automatically pairs the two. 
